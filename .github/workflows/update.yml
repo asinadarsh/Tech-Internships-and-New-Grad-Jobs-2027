@@ -1,0 +1,22 @@
+name: Update list
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/build.mjs
+      - name: Commit if changed
+        run: |
+          git config user.name "hyriko-bot"
+          git config user.email "hyriko-bot@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "Update list" && git push
