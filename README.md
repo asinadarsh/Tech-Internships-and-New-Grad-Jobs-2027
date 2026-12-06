@@ -2,11 +2,11 @@
 
 Internships, new grad and entry-level tech roles in the **United States, India and Canada**, taken straight from company careers pages (Workday, Greenhouse, Lever, Ashby, amazon.jobs and others). Updated automatically several times a day by [Hyriko](https://hyriko.com).
 
-**478 roles posted in the last 30 days. Last updated Sun, 06 Dec 2026 12:49 UTC.**
+**477 roles posted in the last 30 days. Last updated Sun, 06 Dec 2026 12:58 UTC.**
 
 - [United States: internships](#united-states-internships) (250)
 - [United States: new grad and entry level](#united-states-new-grad-and-entry-level) (44)
-- [India: internships](#india-internships) (22)
+- [India: internships](#india-internships) (21)
 - [India: freshers and entry level](#india-freshers-and-entry-level) (20)
 - [Canada: internships](#canada-internships) (25)
 - [Canada: new grad and entry level](#canada-new-grad-and-entry-level) (4)
@@ -345,7 +345,6 @@ Found a closed or wrong listing? [Open an issue](../../issues).
 | [GE Healthcare](https://hyriko.com/companies/ge-healthcare) | [Graduate Engineer Trainee](https://hyriko.com/jobs/graduate-engineer-trainee-at-ge-healthcare-347512eb6c48) | Bengaluru, Karnataka, India | On-site | 15d |
 | [Honeywell](https://hyriko.com/companies/honeywell) | [Intern Bachelors Software Eng](https://hyriko.com/jobs/intern-bachelors-software-eng-at-honeywell-2b4e162449a5) | Bengaluru, Karnataka, India | On-site | 18d |
 | [Hewlett Packard Enterprise](https://hyriko.com/companies/hewlett-packard-enterprise) | [Ph D/Research Intern - AI Research Lab](https://hyriko.com/jobs/ph-d-research-intern-ai-research-lab-at-hewlett-packard-enterprise-d54989316d1b) | Bengaluru, Karnataka, India | On-site | 24d |
-| [Fujitsu](https://hyriko.com/companies/fujitsu) | [SAP AI BTP-AI/Joule Associate Technical Consultant](https://hyriko.com/jobs/sap-ai-btp-ai-joule-associate-technical-consultant-at-fujitsu-028ea6bbf1ed) | Pune, Maharashtra, India | On-site | 29d |
 
 ## India: freshers and entry level
 
@@ -369,7 +368,7 @@ Found a closed or wrong listing? [Open an issue](../../issues).
 | [Apple](https://hyriko.com/companies/apple) | [Junior Software Development Engineer in Test, Sales Engineering](https://hyriko.com/jobs/junior-software-development-engineer-in-test-sales-engineering-at-apple-ae8fa4257ebc) | India | On-site | 16d |
 | [Ingersoll Rand](https://hyriko.com/companies/ingersoll-rand) | [Graduate Engineer Trainee](https://hyriko.com/jobs/graduate-engineer-trainee-at-ingersoll-rand-bcf4dc6eebee) | Pune, India | On-site | 17d |
 | [QuEST Global](https://hyriko.com/companies/quest-global) | [Junior-Reliability & Maintenance Engineer](https://hyriko.com/jobs/junior-reliability-maintenance-engineer-at-quest-global-153d5e1eb821) | Belagavi, Karnataka, India | On-site | 19d |
-| [Leegality](https://hyriko.com/companies/leegality) | [Platform Engineer – Trainee](https://hyriko.com/jobs/platform-engineer-trainee-at-leegality-a1ffef3433a4) | Gurugram, India | On-site | 23d |
+| [Leegality](https://hyriko.com/companies/leegality) | [Platform Engineer – Trainee](https://hyriko.com/jobs/platform-engineer-trainee-at-leegality-a1ffef3433a4) | Gurugram, India | On-site | 24d |
 | [Ingersoll Rand](https://hyriko.com/companies/ingersoll-rand) | [Graduate Engineer Trainee](https://hyriko.com/jobs/graduate-engineer-trainee-at-ingersoll-rand-b4b9a24045f4) | Kolkata, India | On-site | 24d |
 
 ## Canada: internships
