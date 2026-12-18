@@ -2,12 +2,12 @@
 
 Internships, new grad and entry-level tech roles in the **United States, India and Canada**, taken straight from company careers pages (Workday, Greenhouse, Lever, Ashby, amazon.jobs and others). Updated automatically several times a day by [Hyriko](https://hyriko.com).
 
-**476 roles posted in the last 30 days. Last updated Fri, 18 Dec 2026 05:22 UTC.**
+**474 roles posted in the last 30 days. Last updated Fri, 18 Dec 2026 12:45 UTC.**
 
-- [United States: internships](#united-states-internships) (250)
+- [United States: internships](#united-states-internships) (248)
 - [United States: new grad and entry level](#united-states-new-grad-and-entry-level) (57)
 - [India: internships](#india-internships) (17)
-- [India: freshers and entry level](#india-freshers-and-entry-level) (18)
+- [India: freshers and entry level](#india-freshers-and-entry-level) (19)
 - [Canada: internships](#canada-internships) (16)
 - [Canada: new grad and entry level](#canada-new-grad-and-entry-level) (4)
 
@@ -24,10 +24,10 @@ Found a closed or wrong listing? [Open an issue](../../issues).
 | [Barracuda Networks](https://hyriko.com/companies/barracuda-networks) | [Data Engineer Intern](https://hyriko.com/jobs/data-engineer-intern-at-barracuda-networks-05823e4293c0) | Campbell, California, United States | On-site | today |
 | [Two Sigma](https://hyriko.com/companies/two-sigma) | [TSS Hardware Engineering Internship (Summer 2027)](https://hyriko.com/jobs/tss-hardware-engineering-internship-summer-2027-at-two-sigma-ab6968036e11) | New York, New York, United States | On-site | today |
 | [Two Sigma](https://hyriko.com/companies/two-sigma) | [Software Engineering Internship (Summer 2027)](https://hyriko.com/jobs/software-engineering-internship-summer-2027-at-two-sigma-06abc016163f) | New York, New York, United States | On-site | today |
-| [KLA Corporation](https://hyriko.com/companies/kla-corporation) | [Product Development Engineering intern](https://hyriko.com/jobs/product-development-engineering-intern-at-kla-corporation-f9ad55297530) | Milpitas, California, United States | On-site | today |
-| [Becton Dickinson (BD)](https://hyriko.com/companies/becton-dickinson-bd) | [Staked Engineering Intern](https://hyriko.com/jobs/staked-engineering-intern-at-becton-dickinson-bd-f75273693ba6) | Usa Ne, Columbus East, United States | On-site | today |
 | [10x Genomics](https://hyriko.com/companies/10x-genomics) | [Electrical Engineering Intern](https://hyriko.com/jobs/electrical-engineering-intern-at-10x-genomics-0747ac4a5b63) | Pleasanton, California, United States | On-site | today |
 | [10x Genomics](https://hyriko.com/companies/10x-genomics) | [Mechanical Engineering Intern](https://hyriko.com/jobs/mechanical-engineering-intern-at-10x-genomics-399209c4c79b) | Pleasanton, California, United States | On-site | today |
+| [KLA Corporation](https://hyriko.com/companies/kla-corporation) | [Product Development Engineering intern](https://hyriko.com/jobs/product-development-engineering-intern-at-kla-corporation-f9ad55297530) | Milpitas, California, United States | On-site | today |
+| [Becton Dickinson (BD)](https://hyriko.com/companies/becton-dickinson-bd) | [Staked Engineering Intern](https://hyriko.com/jobs/staked-engineering-intern-at-becton-dickinson-bd-f75273693ba6) | Usa Ne, Columbus East, United States | On-site | today |
 | [GlobalFoundries](https://hyriko.com/companies/globalfoundries) | [US Advanced Manufacturing Equipment Engineering Intern, Junior (Summer 2027)](https://hyriko.com/jobs/us-advanced-manufacturing-equipment-engineering-intern-junior-summer-2027-at-glo-bb9638bcce99) | Essex Junction, Vermont, United States | On-site | today |
 | [Amgen](https://hyriko.com/companies/amgen) | [Undergrad Co-op Engineering](https://hyriko.com/jobs/undergrad-co-op-engineering-at-amgen-da1d76ab7077) | Thousand Oaks, California, United States | On-site | today |
 | [Analog Devices](https://hyriko.com/companies/analog-devices) | [RF Design Engineering Intern](https://hyriko.com/jobs/rf-design-engineering-intern-at-analog-devices-41167f44929b) | Wilmington, Massachusetts, United States | On-site | today |
@@ -90,7 +90,6 @@ Found a closed or wrong listing? [Open an issue](../../issues).
 | [Amazon](https://hyriko.com/companies/amazon) | [Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027](https://hyriko.com/jobs/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-202-f37a87d0f689) | Austin, Texas, United States | On-site | 4d |
 | [NVIDIA](https://hyriko.com/companies/nvidia) | [AI Operations Technical Program Management Intern - Summer 2027](https://hyriko.com/jobs/ai-operations-technical-program-management-intern-summer-2027-at-nvidia-35c72731a853) | Santa Clara, California, United States | On-site | 6d |
 | [Analog Devices](https://hyriko.com/companies/analog-devices) | [Design Evaluation Engineering Intern](https://hyriko.com/jobs/design-evaluation-engineering-intern-at-analog-devices-f8b8d281c3e6) | Wilmington, Massachusetts, United States | On-site | 6d |
-| [Bristol Myers Squibb](https://hyriko.com/companies/bristol-myers-squibb) | [Data Science Intern (MS/PhD)-Summer 2027](https://hyriko.com/jobs/data-science-intern-ms-phd-summer-2027-at-bristol-myers-squibb-989d8abaea89) | Remote, United States | Remote | 6d |
 | [KLA Corporation](https://hyriko.com/companies/kla-corporation) | [Mechanical Design Engineer Intern](https://hyriko.com/jobs/mechanical-design-engineer-intern-at-kla-corporation-968e26552a25) | Milpitas, California, United States | On-site | 6d |
 | [Adobe](https://hyriko.com/companies/adobe) | [2027 Intern - Design Engineer](https://hyriko.com/jobs/2027-intern-design-engineer-at-adobe-411f9cedce0e) | United States | On-site | 7d |
 | [NVIDIA](https://hyriko.com/companies/nvidia) | [Research Intern, AI Agent Evaluation and Generation - Summer 2027](https://hyriko.com/jobs/research-intern-ai-agent-evaluation-and-generation-summer-2027-at-nvidia-5796ed2f9736) | Santa Clara, California, United States | On-site | 7d |
@@ -141,10 +140,10 @@ Found a closed or wrong listing? [Open an issue](../../issues).
 | [Amazon](https://hyriko.com/companies/amazon) | [Software Engineering Intern](https://hyriko.com/jobs/software-engineering-intern-at-amazon-caf726ba7bd5) | San Francisco, California, United States | On-site | 10d |
 | [Amazon](https://hyriko.com/companies/amazon) | [Software Engineering Intern](https://hyriko.com/jobs/software-engineering-intern-at-amazon-f5a6e6f07487) | San Francisco, California, United States | On-site | 10d |
 | [Pinterest](https://hyriko.com/companies/pinterest) | [Software Engineer Intern, AI Enablement (USA)](https://hyriko.com/jobs/software-engineer-intern-ai-enablement-usa-at-pinterest-21558e6cbeb4) | San Francisco, Seattle, Wa, California, United States | Hybrid | 10d |
-| [Microsoft](https://hyriko.com/companies/microsoft) | [Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA](https://hyriko.com/jobs/software-engineer-intern-opportunities-for-university-students-coreai-redmond-wa-d283e17a7cec) | Redmond, Washington, United States | On-site | 10d |
-| [Rockwell Automation](https://hyriko.com/companies/rockwell-automation) | [Co-op, Embedded Software Engineer (Jun - Dec 2027)](https://hyriko.com/jobs/co-op-embedded-software-engineer-jun-dec-2027-at-rockwell-automation-98f8551d8a40) | Mayfield Heights, United States | On-site | 11d |
+| [Microsoft](https://hyriko.com/companies/microsoft) | [Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA](https://hyriko.com/jobs/software-engineer-intern-opportunities-for-university-students-coreai-redmond-wa-d283e17a7cec) | Redmond, Washington, United States | On-site | 11d |
+| [Rockwell Automation](https://hyriko.com/companies/rockwell-automation) | [Co-op, Embedded Software Engineer (Jun - Dec 2027)](https://hyriko.com/jobs/co-op-embedded-software-engineer-jun-dec-2027-at-rockwell-automation-98f8551d8a40) | Mayfield Heights, United States | On-site | 12d |
 | [Littelfuse](https://hyriko.com/companies/littelfuse) | [New Product Development Engineering Intern](https://hyriko.com/jobs/new-product-development-engineering-intern-at-littelfuse-8e804671617b) | Champaign, Oak Street, United States | On-site | 12d |
-| [Two Sigma](https://hyriko.com/companies/two-sigma) | [AI Research Scientist - Intern [2027 Summer]](https://hyriko.com/jobs/ai-research-scientist-intern-2027-summer-at-two-sigma-11cb38126675) | New York, New York, United States | On-site | 12d |
+| [Two Sigma](https://hyriko.com/companies/two-sigma) | [AI Research Scientist - Intern [2027 Summer]](https://hyriko.com/jobs/ai-research-scientist-intern-2027-summer-at-two-sigma-11cb38126675) | New York, New York, United States | On-site | 13d |
 | [Entegris](https://hyriko.com/companies/entegris) | [Manufacturing Engineer Intern](https://hyriko.com/jobs/manufacturing-engineer-intern-at-entegris-a0bf0f0e50df) | Bedford, Massachusetts, United States | On-site | 13d |
 | [Entegris](https://hyriko.com/companies/entegris) | [Quality Engineering Intern](https://hyriko.com/jobs/quality-engineering-intern-at-entegris-15b3d04b6ec2) | Franklin, Massachusetts, United States | On-site | 13d |
 | [Entegris](https://hyriko.com/companies/entegris) | [Equipment Engineering Intern](https://hyriko.com/jobs/equipment-engineering-intern-at-entegris-127e9e79a338) | Billerica, Massachusetts, United States | On-site | 13d |
@@ -156,7 +155,6 @@ Found a closed or wrong listing? [Open an issue](../../issues).
 | [Entegris](https://hyriko.com/companies/entegris) | [Quality Engineering Intern](https://hyriko.com/jobs/quality-engineering-intern-at-entegris-463e0847e6d3) | Chaska, Minnesota, United States | On-site | 13d |
 | [JLL India](https://hyriko.com/companies/jll-india) | [Property Engineering Summer 2027 Internship - Minneapolis, MN](https://hyriko.com/jobs/property-engineering-summer-2027-internship-minneapolis-mn-at-jll-india-544d51e7790a) | Minneapolis, Minnesota, United States | On-site | 13d |
 | [JLL India](https://hyriko.com/companies/jll-india) | [Automation Engineering Apprentice](https://hyriko.com/jobs/automation-engineering-apprentice-at-jll-india-3035d9743f4c) | North Haven, Connecticut, United States | On-site | 13d |
-| [JLL India](https://hyriko.com/companies/jll-india) | [Automation Engineering Apprentice](https://hyriko.com/jobs/automation-engineering-apprentice-at-jll-india-562b36c25dbe) | Windsor, Connecticut, United States | On-site | 13d |
 | [JLL India](https://hyriko.com/companies/jll-india) | [Data Analytics Summer 2027 Internship - Atlanta, GA](https://hyriko.com/jobs/data-analytics-summer-2027-internship-atlanta-ga-at-jll-india-fcd6c43b4bc6) | Atlanta, Georgia, United States | On-site | 13d |
 | [Rockwell Automation](https://hyriko.com/companies/rockwell-automation) | [Intern, Mechanical Design Engineer](https://hyriko.com/jobs/intern-mechanical-design-engineer-at-rockwell-automation-70847524b79e) | New York, East Setauket, United States | On-site | 13d |
 | [Rockwell Automation](https://hyriko.com/companies/rockwell-automation) | [Intern, Hardware Engineering (Power Motion)](https://hyriko.com/jobs/intern-hardware-engineering-power-motion-at-rockwell-automation-9725f97e6204) | United States | On-site | 13d |
@@ -179,7 +177,6 @@ Found a closed or wrong listing? [Open an issue](../../issues).
 | [Analog Devices](https://hyriko.com/companies/analog-devices) | [Test Engineering Intern](https://hyriko.com/jobs/test-engineering-intern-at-analog-devices-ef90014d8cad) | United States | On-site | 13d |
 | [Varian Medical Systems](https://hyriko.com/companies/varian-medical-systems) | [SkillBridge Intern - Medical Imaging Service Engineer, Nationwide Opportunities](https://hyriko.com/jobs/skillbridge-intern-medical-imaging-service-engineer-nationwide-opportunities-at--aa1051dfb314) | United States | On-site | 13d |
 | [Xylem India](https://hyriko.com/companies/xylem-india) | [Manufacturing Engineering Intern](https://hyriko.com/jobs/manufacturing-engineering-intern-at-xylem-india-56cd6234ea38) | United States | On-site | 13d |
-| [CIBC](https://hyriko.com/companies/cibc) | [2027 Summer Intern - Software Engineering](https://hyriko.com/jobs/2027-summer-intern-software-engineering-at-cibc-bfa943194da2) | Chicago, Illinois, United States | On-site | 13d |
 | [Samsung Electronics](https://hyriko.com/companies/samsung-electronics) | [Business Operations & Data Analytics Intern](https://hyriko.com/jobs/business-operations-data-analytics-intern-at-samsung-electronics-23980b7fe6d5) | 6555 Excellence Way, Plano, Texas, United States | On-site | 13d |
 | [Samsung Electronics](https://hyriko.com/companies/samsung-electronics) | [2027 SARC/ACL R&D Internship Program – Multiple Engineering Teams](https://hyriko.com/jobs/2027-sarc-acl-r-d-internship-program-multiple-engineering-teams-at-samsung-elect-cd8bf3fffcaf) | United States | On-site | 13d |
 | [Samsung Electronics](https://hyriko.com/companies/samsung-electronics) | [Data Engineer Intern](https://hyriko.com/jobs/data-engineer-intern-at-samsung-electronics-d865e40a35bd) | 6555 Excellence Way, Plano, Texas, United States | On-site | 13d |
@@ -244,7 +241,7 @@ Found a closed or wrong listing? [Open an issue](../../issues).
 | [Labelbox](https://hyriko.com/companies/labelbox) | [Cyber Security Intern (contract)](https://hyriko.com/jobs/cyber-security-intern-contract-at-labelbox-ad85f5437ca5) | Remote, United States | Remote | 16d |
 | [Ericsson](https://hyriko.com/companies/ericsson) | [Technology and AI Intern](https://hyriko.com/jobs/technology-and-ai-intern-at-ericsson-70431deb2b9c) | Plano, Texas, United States | On-site | 16d |
 | [Ericsson](https://hyriko.com/companies/ericsson) | [Cybersecurity Analyst Intern](https://hyriko.com/jobs/cybersecurity-analyst-intern-at-ericsson-bb795ec18fda) | Plano, Texas, United States | On-site | 16d |
-| [Microsoft](https://hyriko.com/companies/microsoft) | [UX Engineer: Intern Opportunities for University Students](https://hyriko.com/jobs/ux-engineer-intern-opportunities-for-university-students-at-microsoft-cb1d9cf64374) | Redmond, Washington, United States | On-site | 16d |
+| [Microsoft](https://hyriko.com/companies/microsoft) | [UX Engineer: Intern Opportunities for University Students](https://hyriko.com/jobs/ux-engineer-intern-opportunities-for-university-students-at-microsoft-cb1d9cf64374) | Redmond, Washington, United States | On-site | 17d |
 | [Snorkel AI](https://hyriko.com/companies/snorkel-ai) | [Research Internship — Human AI Systems](https://hyriko.com/jobs/research-internship-human-ai-systems-at-snorkel-ai-ebdcd771c3e5) | San Francisco, Hybrid, California, United States | Hybrid | 17d |
 | [Texas Instruments](https://hyriko.com/companies/texas-instruments) | [Machine Learning Research Engineering Intern - Kilby Labs](https://hyriko.com/jobs/machine-learning-research-engineering-intern-kilby-labs-at-texas-instruments-b0399191925d) | Dallas, Texas, United States | On-site | 17d |
 | [Bosch](https://hyriko.com/companies/bosch) | [Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools](https://hyriko.com/jobs/digital-design-intern-ai-automation-summer-2027-diablo-tools-at-bosch-914648f63a72) | Atlanta, Georgia, United States | On-site | 17d |
@@ -270,6 +267,7 @@ Found a closed or wrong listing? [Open an issue](../../issues).
 | [Texas Instruments](https://hyriko.com/companies/texas-instruments) | [Synthetic Data for Edge AI System Engineer Intern](https://hyriko.com/jobs/synthetic-data-for-edge-ai-system-engineer-intern-at-texas-instruments-ca508f62fe90) | Dallas, Texas, United States | On-site | 29d |
 | [Texas Instruments](https://hyriko.com/companies/texas-instruments) | [Systems Engineering Intern - MEMS](https://hyriko.com/jobs/systems-engineering-intern-mems-at-texas-instruments-7297dee0dc4e) | Santa Clara, California, United States | On-site | 29d |
 | [Texas Instruments](https://hyriko.com/companies/texas-instruments) | [Systems Engineering Intern (Robotics and AI) at Kilby Labs](https://hyriko.com/jobs/systems-engineering-intern-robotics-and-ai-at-kilby-labs-at-texas-instruments-01759b578ad3) | Dallas, Texas, United States | On-site | 29d |
+| [Allianz](https://hyriko.com/companies/allianz) | [Summer 2027 Graduate Data Science Internship \| Hybrid](https://hyriko.com/jobs/summer-2027-graduate-data-science-internship-hybrid-at-allianz-39bd7de30164) | Minneapolis, Minnesota, United States | On-site | 29d |
 
 ## United States: new grad and entry level
 
@@ -310,7 +308,7 @@ Found a closed or wrong listing? [Open an issue](../../issues).
 | [Amazon](https://hyriko.com/companies/amazon) | [Hardware Development Engineer LEO, Early Career 2027, Early Career - 2027](https://hyriko.com/jobs/hardware-development-engineer-leo-early-career-2027-early-career-2027-at-amazon-f27048d4ae1c) | Seattle, Washington, United States | On-site | 10d |
 | [GlobalFoundries](https://hyriko.com/companies/globalfoundries) | [Systems Engineer (2027 New College Graduate)](https://hyriko.com/jobs/systems-engineer-2027-new-college-graduate-at-globalfoundries-5d5d9164187d) | Richardson, Texas, United States | On-site | 11d |
 | [GlobalFoundries](https://hyriko.com/companies/globalfoundries) | [Technology Development Engineer, Ultra-Low Power (ULP) CMOS (2026 New College Graduate)](https://hyriko.com/jobs/technology-development-engineer-ultra-low-power-ulp-cmos-2026-new-college-gradua-9dc30bf6e90d) | New York, Malta, United States | On-site | 12d |
-| [Two Sigma](https://hyriko.com/companies/two-sigma) | [AI Research Scientist - Campus Full-Time](https://hyriko.com/jobs/ai-research-scientist-campus-full-time-at-two-sigma-667da3a6ed57) | New York, New York, United States | On-site | 12d |
+| [Two Sigma](https://hyriko.com/companies/two-sigma) | [AI Research Scientist - Campus Full-Time](https://hyriko.com/jobs/ai-research-scientist-campus-full-time-at-two-sigma-667da3a6ed57) | New York, New York, United States | On-site | 13d |
 | [Keysight Technologies](https://hyriko.com/companies/keysight-technologies) | [NPI Engineer - SW Test Automation & HW, Recent Graduate](https://hyriko.com/jobs/npi-engineer-sw-test-automation-hw-recent-graduate-at-keysight-technologies-545dee39ddfb) | Colorado Springs, Colorado, United States | On-site | 13d |
 | [Boeing](https://hyriko.com/companies/boeing) | [Spacecraft Thermal Engineer (Early Career) - Millennium Space Systems](https://hyriko.com/jobs/spacecraft-thermal-engineer-early-career-millennium-space-systems-at-boeing-6001426a767c) | El Segundo, California, United States | On-site | 13d |
 | [Boeing](https://hyriko.com/companies/boeing) | [Entry-Level Electrical Engineer](https://hyriko.com/jobs/entry-level-electrical-engineer-at-boeing-91ce7f2ebd45) | Huntsville, Alabama, United States | On-site | 13d |
@@ -337,14 +335,14 @@ Found a closed or wrong listing? [Open an issue](../../issues).
 
 | Company | Role | Location | Mode | Posted |
 | --- | --- | --- | --- | --- |
+| [Cigna](https://hyriko.com/companies/cigna) | [Software Engineering Intern](https://hyriko.com/jobs/software-engineering-intern-at-cigna-ce2a600b3e32) | Bengaluru, India | On-site | today |
 | [GE Healthcare](https://hyriko.com/companies/ge-healthcare) | [Graduate Engineer Trainee](https://hyriko.com/jobs/graduate-engineer-trainee-at-ge-healthcare-0fda5113482b) | Bengaluru, Karnataka, India | On-site | 2d |
 | [GE Healthcare](https://hyriko.com/companies/ge-healthcare) | [Graduate Engineer Trainee](https://hyriko.com/jobs/graduate-engineer-trainee-at-ge-healthcare-c6f81eb60f32) | Bengaluru, Karnataka, India | On-site | 2d |
 | [PayPal](https://hyriko.com/companies/paypal) | [Data Science Intern](https://hyriko.com/jobs/data-science-intern-at-paypal-64ba576f2045) | Chennai, Tamil Nadu, India | On-site | 2d |
-| [Red Hat](https://hyriko.com/companies/red-hat) | [Apprentice – Associate Data Scientist (AI & Data)](https://hyriko.com/jobs/apprentice-associate-data-scientist-ai-data-at-red-hat-e129b50c709b) | Pune, Tower 6, India | On-site | 2d |
-| [Red Hat](https://hyriko.com/companies/red-hat) | [Apprentice - Associate Software Engineer](https://hyriko.com/jobs/apprentice-associate-software-engineer-at-red-hat-f67792326520) | Pune, Tower 6, India | On-site | 2d |
+| [Red Hat](https://hyriko.com/companies/red-hat) | [Apprentice – Associate Data Scientist (AI & Data)](https://hyriko.com/jobs/apprentice-associate-data-scientist-ai-data-at-red-hat-e129b50c709b) | Pune, Tower 6, India | On-site | 3d |
+| [Red Hat](https://hyriko.com/companies/red-hat) | [Apprentice - Associate Software Engineer](https://hyriko.com/jobs/apprentice-associate-software-engineer-at-red-hat-f67792326520) | Pune, Tower 6, India | On-site | 3d |
 | [Amazon](https://hyriko.com/companies/amazon) | [SDE I Intern, Amazon University Talent Acquisition](https://hyriko.com/jobs/sde-i-intern-amazon-university-talent-acquisition-at-amazon-d6268cd4e8b8) | Bengaluru, Karnataka, India | On-site | 4d |
 | [GE Healthcare](https://hyriko.com/companies/ge-healthcare) | [Graduate Engineer Trainee](https://hyriko.com/jobs/graduate-engineer-trainee-at-ge-healthcare-b70808c850ab) | Bengaluru, Karnataka, India | On-site | 10d |
-| [QuEST Global](https://hyriko.com/companies/quest-global) | [BE or Diploma in Mechanical/Production/Automobile Engineering Freelancer Internship- Pune](https://hyriko.com/jobs/be-or-diploma-in-mechanical-production-automobile-engineering-freelancer-interns-7e2f75bd8e33) | Pune, Maharashtra, India | On-site | 10d |
 | [Airbus](https://hyriko.com/companies/airbus) | [Retrofit Solutions Associate Engineer - Intern](https://hyriko.com/jobs/retrofit-solutions-associate-engineer-intern-at-airbus-9f4189489614) | Bangalore Area, India | On-site | 11d |
 | [Airbus](https://hyriko.com/companies/airbus) | [Retrofit Solutions Associate Engineer - Intern](https://hyriko.com/jobs/retrofit-solutions-associate-engineer-intern-at-airbus-ada63e4db959) | Bangalore Area, India | On-site | 11d |
 | [Proofpoint](https://hyriko.com/companies/proofpoint) | [AI Research Intern](https://hyriko.com/jobs/ai-research-intern-at-proofpoint-6c4f37cc4565) | Hyderabad, India | On-site | 13d |
@@ -353,17 +351,18 @@ Found a closed or wrong listing? [Open an issue](../../issues).
 | [Marriott International](https://hyriko.com/companies/marriott-international) | [Apprentice-Engineering](https://hyriko.com/jobs/apprentice-engineering-at-marriott-international-780d1f54a94b) | Bhopal, Madhya Pradesh, India | On-site | 18d |
 | [SambaNova Systems](https://hyriko.com/companies/sambanova-systems) | [Compiler Engineer Intern](https://hyriko.com/jobs/compiler-engineer-intern-at-sambanova-systems-b057e0470d64) | Bengaluru, Karnataka, India | On-site | 22d |
 | [Mahindra Lifespace Developers](https://hyriko.com/companies/mahindra-lifespace-developers) | [Engineer - Body Systems CoE](https://hyriko.com/jobs/engineer-body-systems-coe-at-mahindra-lifespace-developers-544e2aef90c1) | Chennai, India | On-site | 24d |
-| [Microsoft](https://hyriko.com/companies/microsoft) | [Software Engineer Apprenticeship](https://hyriko.com/jobs/software-engineer-apprenticeship-at-microsoft-eb2ef9541c8e) | Multiple Locations, Multiple Locations, India | On-site | 24d |
+| [Microsoft](https://hyriko.com/companies/microsoft) | [Software Engineer Apprenticeship](https://hyriko.com/jobs/software-engineer-apprenticeship-at-microsoft-eb2ef9541c8e) | Multiple Locations, Multiple Locations, India | On-site | 25d |
 
 ## India: freshers and entry level
 
 | Company | Role | Location | Mode | Posted |
 | --- | --- | --- | --- | --- |
-| [Indegene](https://hyriko.com/companies/indegene) | [Junior Analyst: AI Commercialisation & Growth](https://hyriko.com/jobs/junior-analyst-ai-commercialisation-growth-at-indegene-5ae3361fb2b5) | Bengaluru, India | On-site | today |
+| [Piramal Pharma](https://hyriko.com/companies/piramal-pharma) | [Trainee - Engineering](https://hyriko.com/jobs/trainee-engineering-at-piramal-pharma-9898c208a873) | Ennore, Tamil Nadu, India | On-site | today |
+| [Indegene](https://hyriko.com/companies/indegene) | [Junior Analyst: AI Commercialisation & Growth](https://hyriko.com/jobs/junior-analyst-ai-commercialisation-growth-at-indegene-5ae3361fb2b5) | Bengaluru, India | On-site | 1d |
 | [Danaher](https://hyriko.com/companies/danaher) | [MES Junior Developer](https://hyriko.com/jobs/mes-junior-developer-at-danaher-3b3acfa89915) | Bengaluru, Karnataka, India | On-site | 1d |
-| [Citigroup](https://hyriko.com/companies/citigroup) | [Junior Angular Developer](https://hyriko.com/jobs/junior-angular-developer-at-citigroup-5dc9e917c80a) | 1/124, Shivaji Gardens, Moonli, India | On-site | 3d |
+| [Citigroup](https://hyriko.com/companies/citigroup) | [Junior Angular Developer](https://hyriko.com/jobs/junior-angular-developer-at-citigroup-5dc9e917c80a) | 1/124, Shivaji Gardens, Moonli, India | On-site | 4d |
 | [ThoughtWorks](https://hyriko.com/companies/thoughtworks) | [Graduate Developer (Associate)](https://hyriko.com/jobs/graduate-developer-associate-at-thoughtworks-32decb046e35) | Remote, Singapore, India | Remote | 7d |
-| [Citigroup](https://hyriko.com/companies/citigroup) | [Junior Java Backend Developer](https://hyriko.com/jobs/junior-java-backend-developer-at-citigroup-3ecd0c031612) | Pune Maharashtra India, India | On-site | 7d |
+| [Citigroup](https://hyriko.com/companies/citigroup) | [Junior Java Backend Developer](https://hyriko.com/jobs/junior-java-backend-developer-at-citigroup-3ecd0c031612) | Pune Maharashtra India, India | On-site | 8d |
 | [Cisco Systems](https://hyriko.com/companies/cisco-systems) | [Junior Software Engineer – System QA](https://hyriko.com/jobs/junior-software-engineer-system-qa-at-cisco-systems-16edd2ebda68) | Bengaluru, India | On-site | 9d |
 | [Cisco Systems](https://hyriko.com/companies/cisco-systems) | [Junior Software Engineer – System QA](https://hyriko.com/jobs/junior-software-engineer-system-qa-at-cisco-systems-9f7c3d38a5b6) | Bengaluru, India | On-site | 9d |
 | [Amazon](https://hyriko.com/companies/amazon) | [Software Dev Engineer I, Amazon University Talent Acquisition](https://hyriko.com/jobs/software-dev-engineer-i-amazon-university-talent-acquisition-at-amazon-e709b52f7a3f) | Bengaluru, Karnataka, India | On-site | 10d |
@@ -373,17 +372,17 @@ Found a closed or wrong listing? [Open an issue](../../issues).
 | [Micron Technology](https://hyriko.com/companies/micron-technology) | [Graduate Engineering Technician](https://hyriko.com/jobs/graduate-engineering-technician-at-micron-technology-94a26de83948) | Sanand, 303a, At/ssd/mod, India | On-site | 13d |
 | [FIS (Fidelity National Information Services)](https://hyriko.com/companies/fis-fidelity-national-information-services) | [HPNS/ Tandem Junior Engineer](https://hyriko.com/jobs/hpns-tandem-junior-engineer-at-fis-fidelity-national-information-services-95aadd79cff5) | Noida, Uttar Pradesh, India | On-site | 23d |
 | [Amazon](https://hyriko.com/companies/amazon) | [Software Dev Engineer I, Amazon University Talent Acquisition](https://hyriko.com/jobs/software-dev-engineer-i-amazon-university-talent-acquisition-at-amazon-d720ba3f7b5a) | Bengaluru, Karnataka, India | On-site | 23d |
-| [Apple](https://hyriko.com/companies/apple) | [Early Career - Software Development Engineer in Test( Web + Server) — Find My](https://hyriko.com/jobs/early-career-software-development-engineer-in-test-web-server-find-my-at-apple-4e7910b7fcd0) | India | On-site | 23d |
+| [Apple](https://hyriko.com/companies/apple) | [Early Career - Software Development Engineer in Test( Web + Server) — Find My](https://hyriko.com/jobs/early-career-software-development-engineer-in-test-web-server-find-my-at-apple-4e7910b7fcd0) | India | On-site | 24d |
 | [Tata Capital](https://hyriko.com/companies/tata-capital) | [AVP - Data Science - Analytics - Mumbai - Lodha (I-Think Techno Campus) - MM](https://hyriko.com/jobs/avp-data-science-analytics-mumbai-lodha-i-think-techno-campus-mm-at-tata-capital-95183cd0ac3d) | Mumbai, Maharashtra, India | On-site | 24d |
 | [Tata Capital](https://hyriko.com/companies/tata-capital) | [Wealth Data Analyst - Mumbai - Lodha (I-Think Techno Campus)](https://hyriko.com/jobs/wealth-data-analyst-mumbai-lodha-i-think-techno-campus-at-tata-capital-c30604f52b9a) | Mumbai, Maharashtra, India | On-site | 25d |
-| [Apple](https://hyriko.com/companies/apple) | [Junior Software Development Engineer in Test, Sales Engineering](https://hyriko.com/jobs/junior-software-development-engineer-in-test-sales-engineering-at-apple-ae8fa4257ebc) | India | On-site | 27d |
+| [Apple](https://hyriko.com/companies/apple) | [Junior Software Development Engineer in Test, Sales Engineering](https://hyriko.com/jobs/junior-software-development-engineer-in-test-sales-engineering-at-apple-ae8fa4257ebc) | India | On-site | 28d |
 
 ## Canada: internships
 
 | Company | Role | Location | Mode | Posted |
 | --- | --- | --- | --- | --- |
 | [Cisco Systems](https://hyriko.com/companies/cisco-systems) | [Software Developer Embedded Systems I (Co-op) - Canada](https://hyriko.com/jobs/software-developer-embedded-systems-i-co-op-canada-at-cisco-systems-b3e19d1fc909) | Ontario, Kanata, Canada | On-site | 2d |
-| [Rockwell Automation](https://hyriko.com/companies/rockwell-automation) | [Co-op, Robotics Research - Physical AI (Summer 2027)](https://hyriko.com/jobs/co-op-robotics-research-physical-ai-summer-2027-at-rockwell-automation-83d64d20e929) | Waterloo, Ontario, Canada | On-site | 3d |
+| [Rockwell Automation](https://hyriko.com/companies/rockwell-automation) | [Co-op, Robotics Research - Physical AI (Summer 2027)](https://hyriko.com/jobs/co-op-robotics-research-physical-ai-summer-2027-at-rockwell-automation-83d64d20e929) | Waterloo, Ontario, Canada | On-site | 4d |
 | [Mastercard](https://hyriko.com/companies/mastercard) | [Software Engineer Intern, Summer 2027 - Vancouver, Canada](https://hyriko.com/jobs/software-engineer-intern-summer-2027-vancouver-canada-at-mastercard-14580f37ccf7) | Vancouver, British Columbia, Canada | On-site | 4d |
 | [Proofpoint](https://hyriko.com/companies/proofpoint) | [AI Integration Intern](https://hyriko.com/jobs/ai-integration-intern-at-proofpoint-471979df4a0b) | Toronto, Canada | On-site | 7d |
 | [Mastercard](https://hyriko.com/companies/mastercard) | [Software Engineer Intern, Summer 2027 - Toronto, Canada](https://hyriko.com/jobs/software-engineer-intern-summer-2027-toronto-canada-at-mastercard-ded37b4092b6) | Toronto, Ontario, Canada | On-site | 7d |
