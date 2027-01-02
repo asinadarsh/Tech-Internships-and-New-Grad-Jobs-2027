@@ -17,10 +17,10 @@ const MODE = { remote: "Remote", hybrid: "Hybrid", onsite: "On-site" };
 const SECTIONS = [
   ["US", "internship", "United States: internships"],
   ["US", "new_grad", "United States: new grad and entry level"],
-  ["IN", "internship", "India: internships"],
-  ["IN", "new_grad", "India: freshers and entry level"],
   ["CA", "internship", "Canada: internships"],
   ["CA", "new_grad", "Canada: new grad and entry level"],
+  ["IN", "internship", "India: internships"],
+  ["IN", "new_grad", "India: freshers and entry level"],
 ];
 const anchor = (t) => t.toLowerCase().replace(/[^a-z0-9 -]/g, "").trim().replace(/ +/g, "-");
 
