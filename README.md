@@ -2,7 +2,7 @@
 
 Software, data, AI and hardware internships and new grad roles in the **United States and Canada** (plus India), taken straight from company careers pages (Workday, Greenhouse, Lever, Ashby, amazon.jobs and others). Updated automatically every few hours by [Hyriko](https://hyriko.com). No sign-up: every link goes to the role's page, and applying is free.
 
-**803 roles posted in the last 30 days. Last updated Sat, 02 Jan 2027 05:53 UTC.**
+**803 roles posted in the last 30 days. Last updated Sat, 02 Jan 2027 06:14 UTC.**
 
 - [United States: internships](#united-states-internships) (250)
 - [United States: new grad and entry level](#united-states-new-grad-and-entry-level) (143)
@@ -57,7 +57,7 @@ Found a closed or wrong listing? [Open an issue](../../issues). If this list hel
 | [ClearML](https://hyriko.com/companies/clearml) | [Engineering Intern](https://hyriko.com/jobs/engineering-intern-at-clearml-0e962c063b56) | New York, New York, United States | On-site | 6d |
 | [ClearML](https://hyriko.com/companies/clearml) | [Conversational AI & Member Experience Intern](https://hyriko.com/jobs/conversational-ai-member-experience-intern-at-clearml-9b92cbaf5f86) | New York, New York, United States | On-site | 6d |
 | [Astera Labs](https://hyriko.com/companies/astera-labs) | [Product Applications Engineer Intern (Custom Silicon)](https://hyriko.com/jobs/product-applications-engineer-intern-custom-silicon-at-astera-labs-dd0708c11b33) | San Jose, California, United States | On-site | 7d |
-| [Ericsson](https://hyriko.com/companies/ericsson) | [AI and Automation Engineer Intern](https://hyriko.com/jobs/ai-and-automation-engineer-intern-at-ericsson-4c0fcc63bbf1) | Plano, Texas, United States | On-site | 7d |
+| [Ericsson](https://hyriko.com/companies/ericsson) | [AI and Automation Engineer Intern](https://hyriko.com/jobs/ai-and-automation-engineer-intern-at-ericsson-4c0fcc63bbf1) | Plano, Texas, United States | On-site | 8d |
 | [Beli](https://hyriko.com/companies/beli) | [Data Science Intern - Summer 2027](https://hyriko.com/jobs/data-science-intern-summer-2027-at-beli-142c9693e8f1) | New York, United States | On-site | 8d |
 | [Beli](https://hyriko.com/companies/beli) | [Software Engineer Intern - Summer 2027](https://hyriko.com/jobs/software-engineer-intern-summer-2027-at-beli-767171eac4c7) | New York, United States | On-site | 8d |
 | [JLL India](https://hyriko.com/companies/jll-india) | [Engineering Summer 2027 Internship - Brooklyn, NY](https://hyriko.com/jobs/engineering-summer-2027-internship-brooklyn-ny-at-jll-india-b1222c9a7fb3) | Brooklyn, New York, United States | On-site | 8d |
